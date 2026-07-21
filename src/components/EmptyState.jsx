@@ -5,9 +5,7 @@ function EmptyState() {
         No users found
       </h2>
 
-      <p className="mt-2 text-gray-500">
-        Try changing your search or filters.
-      </p>
+   
     </div>
   );
 }

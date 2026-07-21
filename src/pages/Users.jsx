@@ -57,7 +57,6 @@ function Users() {
     return matchesSearch && matchesCity && matchesCompany && matchesDomain;
   });
 
-  
   const sortedUsers = [...filteredUsers].sort((a, b) => {
     if (sortBy === "id") {
       return a.id - b.id;
@@ -86,7 +85,6 @@ function Users() {
     return 0;
   });
 
-
   const totalPages = Math.ceil(sortedUsers.length / usersPerPage);
 
   const lastIndex = currentPage * usersPerPage;
@@ -108,14 +106,12 @@ function Users() {
   return (
     <div className="min-h-screen bg-gray-100 px-4 py-8">
       <div className="mx-auto max-w-7xl">
-        {/* Header */}
         <div className="mb-8">
           <h1 className="text-4xl font-bold text-gray-800 ">User Management</h1>
 
           <p className="mt-2 text-gray-500">Manage and explore all users</p>
         </div>
 
-        {/* Search */}
         <div className="mb-6">
           <SearchBar
             search={search}
@@ -126,7 +122,6 @@ function Users() {
           />
         </div>
 
-        {/* Filters */}
         <div className="mb-6">
           <Filters
             city={city}
@@ -181,7 +176,6 @@ function Users() {
           <UserTable users={currentUsers} />
         )}
 
-      
         {totalPages > 0 && (
           <Pagination
             currentPage={currentPage}

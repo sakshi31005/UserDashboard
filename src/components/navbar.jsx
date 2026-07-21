@@ -6,7 +6,7 @@ function Navbar() {
       <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4">
         <Link
           to="/"
-          className="text-2xl font-bold text-indigo-600"
+          className="text-2xl font-bold text-blue-800"
         >
           User Dashboard
         </Link>

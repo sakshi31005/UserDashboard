@@ -106,10 +106,10 @@ function Users() {
   return (
     <div className="min-h-screen bg-gray-100 px-4 py-8">
       <div className="mx-auto max-w-7xl">
-        <div className="mb-8 justify-between sm:flex sm:items-center sm:space-x-4">
-          <h1 className="text-4xl font-bold text-blue-800 ">User Management</h1>
+        <div className="mb-8">
+          <h1 className="text-4xl font-bold text-gray-800 ">User Management</h1>
 
-          <p className="mt-2 text-blue-500">Manage and explore all users</p>
+          <p className="mt-2 text-gray-500">Manage and explore all users</p>
         </div>
 
         <div className="mb-6">
